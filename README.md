@@ -1,4 +1,4 @@
-:::writing{variant="document" id="73182" title="GitHub README.md"}
+
 # 🍽️ Shenoy Hotel – Billing System
 
 A Java-based Hotel Billing and Daily Earnings Management System developed using Java.
