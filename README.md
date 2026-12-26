@@ -1,7 +1,25 @@
 
-# 🍽️ Shenoy Hotel – Billing System
+# 🍽️ Shenoy Hotel – Billing Management System
 
-A Java-based Hotel Billing and Daily Earnings Management System developed using Java.
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" />
+  <img src="https://img.shields.io/badge/IDE-Eclipse-purple?style=for-the-badge&logo=eclipseide" />
+  <img src="https://img.shields.io/badge/Project-Academic-blue?style=for-the-badge" />
+</p>
+
+<p align="center">
+  A simple and efficient Java application for customer billing, receipt generation and daily earnings management.
+</p>
+
+---
+
+## 👩‍💻 Developed By
+
+**Anusha P**
+
+*Java Developer | Student Project*
+
+---
 
 ## 📌 Project Overview
 
