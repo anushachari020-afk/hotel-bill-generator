@@ -1,5 +1,5 @@
 
-# 🍽️ Shenoy Hotel – Billing Management System
+# 🍽️ Hotel Billing Management System
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" />
